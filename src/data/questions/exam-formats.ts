@@ -170,7 +170,7 @@ export const examFormatQuestions: AuthoredQuestion[] = [
       label: 'Azure OpenAI in Microsoft Foundry Models REST API reference',
       url: 'https://learn.microsoft.com/azure/foundry/openai/reference',
       quote:
-        'What sampling temperature to use, between 0 and 2. Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.',
+        'Higher values like 0.8 will make the output more random, while lower values like 0.2 will make it more focused and deterministic.',
     },
     tags: ['parameters', 'yes-no'],
   },

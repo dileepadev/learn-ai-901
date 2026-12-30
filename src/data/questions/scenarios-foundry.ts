@@ -91,7 +91,7 @@ export const foundryScenarioQuestions: AuthoredQuestion[] = [
       label: 'Hosted agents in Foundry Agent Service',
       url: 'https://learn.microsoft.com/azure/foundry/agents/concepts/hosted-agents',
       quote:
-        "Every Hosted agent deployed to a Foundry project gets its own dedicated Microsoft Entra ID (agent identity) and dedicated endpoint - both created automatically at deploy time. You don't need to configure managed identities or routing manually.",
+        "Each hosted agent deployed to a Foundry project gets its own dedicated Microsoft Entra ID (agent identity) and dedicated endpoint - both created automatically at deploy time. You don't need to configure managed identities or routing manually.",
     },
     tags: ['agents', 'hosted', 'currency', 'hard'],
   },

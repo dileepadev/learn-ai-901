@@ -503,7 +503,7 @@ export const responsibleAiQuestions: AuthoredQuestion[] = [
       label: 'Guardrails and controls overview in Microsoft Foundry',
       url: 'https://learn.microsoft.com/azure/foundry/guardrails/guardrails-overview',
       quote:
-        'Microsoft Foundry provides safety and security guardrails that you can apply to core models and agents. Agent guardrails are in preview. Guardrails consist of a set of controls. The controls define a risk to be detected, intervention points to scan for the risk, and the response action to take in the model or agent when the risk is detected.',
+        'Microsoft Foundry provides safety and security guardrails that you can apply to core models and agents. Agent guardrails for content safety in Foundry Agent Service are in preview. Guardrails consist of a set of controls. The controls define a risk to detect, intervention points to scan for the risk, and the response action to take in the model or agent when the risk is detected.',
     },
     tags: ['reliability', 'content-safety'],
   },
