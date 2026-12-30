@@ -504,7 +504,7 @@ export const foundryScenarioQuestions: AuthoredQuestion[] = [
     explanation:
       'Chunking is the most common cause of poor RAG quality. Microsoft\'s own troubleshooting guidance points first at chunking strategy, embedding model quality, and search configuration when retrieval returns irrelevant or unfocused passages.',
     reference: {
-      label: 'RAG in Azure AI Search',
+      label: 'RAG and generative AI - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview',
       quote:
         'During indexing, use chunking to subdivide large documents so that portions can be matched on independently.',
@@ -544,7 +544,7 @@ export const foundryScenarioQuestions: AuthoredQuestion[] = [
     explanation:
       'Microsoft\'s guidance is explicit: use agentic retrieval when the client is an agent or chatbot, queries are complex or conversational, and you want structured responses with citations. It uses conversation history for context and decomposes the question into parallel subqueries.',
     reference: {
-      label: 'Agentic retrieval overview - Azure AI Search',
+      label: 'Agentic retrieval overview - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/agentic-retrieval-overview',
       quote:
         'Use agentic retrieval when you want to provide agents and apps with the most relevant content for answering harder questions, drawing on chat context, your proprietary content, and external sources.',

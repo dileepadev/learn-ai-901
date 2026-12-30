@@ -665,7 +665,7 @@ export const scenarioQuestions: AuthoredQuestion[] = [
     explanation:
       'Embeddings place text by meaning, so semantically related passages sit close together even with no vocabulary overlap. Hybrid search combines this with keyword matching for the best of both.',
     reference: {
-      label: 'Vector search overview - Azure AI Search',
+      label: 'Vector search overview - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/vector-search-overview',
       quote:
         'Because the content is numeric rather than plain text, matching is based on vectors that are most similar to the query vector. This approach enables matching across: Semantic or conceptual likeness. For example, "dog" and "canine" are conceptually similar but linguistically distinct.',
