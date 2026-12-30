@@ -131,7 +131,7 @@ export const genaiModels: Module = {
       blocks: [
         {
           t: 'table',
-          headers: ['Parameter', 'Controls', 'Exam-critical detail'],
+          headers: ['Parameter', 'Controls', 'Remember'],
           rows: [
             ['`temperature`', 'Randomness of token selection', '≈0 → focused, deterministic. ≈1+ → creative, varied.'],
             ['`top_p`', 'Probability mass of candidate tokens (nucleus sampling)', 'An **alternative** to temperature - tune one, not both.'],
@@ -149,12 +149,12 @@ export const genaiModels: Module = {
         {
           t: 'changed',
           title: 'Reasoning models ignore the sampling knobs',
-          body: 'Reasoning models such as the GPT-5 series reject `temperature`, `top_p` and the two penalties. You steer them with `reasoning_effort` (and `verbosity`), and cap length with `max_completion_tokens` in Chat Completions or `max_output_tokens` in the Responses API. The classic parameters still apply to non-reasoning models such as `gpt-4.1` - and the exam still expects you to know what each one does.',
+          body: 'Reasoning models such as the GPT-5 series reject `temperature`, `top_p` and the two penalties. You steer them with `reasoning_effort` (and `verbosity`), and cap length with `max_completion_tokens` in Chat Completions or `max_output_tokens` in the Responses API. The classic parameters still apply to non-reasoning models such as `gpt-4.1`, so learn what each one does.',
         },
         {
           t: 'trap',
           title: 'The max_tokens trap',
-          body: 'At least one question will offer "limits the size of the prompt you can send" as a plausible answer for `max_tokens`. It limits the **completion**. Prompt length is bounded separately by the model\'s **context window**, and prompt + completion together must fit inside it.',
+          body: '"It limits the size of the prompt you can send" sounds right for `max_tokens`, but it is wrong. It limits the **completion**. Prompt length is bounded separately by the model\'s **context window**, and prompt + completion together must fit inside it.',
         },
         { t: 'check', qid: 'mc-006' },
         { t: 'check', qid: 'mc-008' },

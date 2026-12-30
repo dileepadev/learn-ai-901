@@ -63,7 +63,7 @@ export const foundryPlatform: Module = {
         },
         {
           t: 'key',
-          title: 'The distinction that gets tested',
+          title: 'Resource level or project level?',
           body: 'Security, networking, governance and connectivity are configured **at the resource level** and inherited. Individual deployments, agents and experiments live **in the project**. The design goal is to take IT admins out of the day-to-day loop.',
           priority: 'high',
         },
@@ -76,7 +76,7 @@ export const foundryPlatform: Module = {
       blocks: [
         {
           t: 'changed',
-          title: 'This is the biggest currency trap on the exam',
+          title: 'You no longer need a hub',
           body: 'Older material says you must create an **AI hub** - with its own Azure Storage account, Key Vault and container registry - before you can create a project. Microsoft has moved most hub capabilities under the **Foundry resource** type. Hub-based projects are now accessible in the **Foundry (classic)** portal, and new investment is in Foundry projects.',
         },
         {

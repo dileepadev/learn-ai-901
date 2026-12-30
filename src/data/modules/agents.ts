@@ -46,7 +46,7 @@ export const agents: Module = {
       blocks: [
         {
           t: 'changed',
-          title: 'This terminology is new and very likely to be tested',
+          title: 'The three agent types are new terminology',
           body: 'Foundry Agent Service now offers **prompt agents**, **voice-based prompt agents** and **hosted agents**. If your notes only describe "creating an agent with instructions and tools" without naming the types, they predate this.',
         },
         {
@@ -163,7 +163,7 @@ print(response.output_text)`,
         {
           t: 'changed',
           title: 'Threads and runs are the older API',
-          body: 'Samples that call `create_thread()`, `create_message()` and `create_and_process_run()` against a connection string come from the earlier Assistants-style API and version 1.x of the SDK. The current pattern (version 2.x) uses a **project endpoint**, **agent versions**, **conversations** and the **Responses API**. You may be asked to recognise which is current.',
+          body: 'Samples that call `create_thread()`, `create_message()` and `create_and_process_run()` against a connection string come from the earlier Assistants-style API and version 1.x of the SDK. The current pattern (version 2.x) uses a **project endpoint**, **agent versions**, **conversations** and the **Responses API**.',
         },
         { t: 'check', qid: 'fg-024' },
         { t: 'check', qid: 'fg-037' },

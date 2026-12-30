@@ -2,7 +2,7 @@
   /**
    * Build a Content Understanding field schema by toggling fields, and watch
    * the JSON it produces. The point is the Extract / Classify / Generate
-   * choice, which the exam tests directly.
+   * choice.
    */
   type Method = 'extract' | 'classify' | 'generate';
 

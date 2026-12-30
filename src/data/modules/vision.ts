@@ -65,7 +65,7 @@ export const vision: Module = {
       blocks: [
         {
           t: 'p',
-          md: 'A classic vision service returns **structured findings**. A multimodal model **reasons in prose** about what it sees. That is the distinction the exam objective "interpret visual input in prompts" is testing.',
+          md: 'A classic vision service returns **structured findings**. A multimodal model **reasons in prose** about what it sees. That is the difference behind the skill "interpret visual input in prompts".',
         },
         {
           t: 'table',
