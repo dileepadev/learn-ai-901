@@ -74,10 +74,7 @@ async function answer(card) {
   } else if ((await slots.count()) > 0) {
     // Drag and drop, answered by select-and-place: pick up a value, then choose its row.
     format = 'match';
-    for (let i = 0; i < (await slots.count()); i++) {
-      await card.locator('.tokens .token').first().click();
-      await slots.nth(i).click();
-    }
+    for (let i = 0; i < (await slots.count()); i++) await placeFirstValue(card, slots.nth(i));
   } else {
     // Build list: select each step to move it into the answer area.
     const steps = card.locator('.steps .token');
@@ -85,6 +82,36 @@ async function answer(card) {
   }
   await checkAnswer(card);
   return format;
+}
+
+/**
+ * Place the first value in a row, and confirm it landed. A click can go missing
+ * straight after a failed drag, and one empty row blocks "Check answer".
+ */
+async function placeFirstValue(card, slot) {
+  const filled = () => slot.evaluate((el) => el.classList.contains('filled'));
+  for (let attempt = 0; attempt < 3 && !(await filled()); attempt++) {
+    // Selecting a value that is already picked up would put it down again.
+    if ((await card.locator('.tokens .token.held').count()) === 0) await card.locator('.tokens .token').first().click();
+    await slot.click();
+  }
+}
+
+/** Drag the first value onto the first row, retrying because browsers drop some synthetic drags. */
+async function dragFirstValue(card) {
+  // Both ends must be on screen first, because scrolling mid-drag cancels a native drag.
+  await card.locator('.dnd').evaluate((el) => el.scrollIntoView({ block: 'start' }));
+  for (let attempt = 0; attempt < 3; attempt++) {
+    await card.locator('.tokens .token').first().dragTo(card.locator('button.slot').first(), { timeout: 5000 }).catch(() => {});
+    const landed = await card
+      .locator('button.slot.filled')
+      .first()
+      .waitFor({ timeout: 1500 })
+      .then(() => true)
+      .catch(() => false);
+    if (landed) return true;
+  }
+  return false;
 }
 
 async function checkAnswer(card) {
@@ -174,17 +201,10 @@ for (let guard = 0; guard < 30; guard++) {
   const card = page.locator('.question-sheet');
   if (!(await card.isVisible().catch(() => false))) break;
   if (!dragged && (await card.locator('button.slot').count()) > 0) {
-    // Real drag and drop, once: a value dragged onto a row fills it. Both ends
-    // must be on screen first, because scrolling mid-drag cancels a native drag.
-    await card.locator('.dnd').evaluate((el) => el.scrollIntoView({ block: 'start' }));
-    await card.locator('.tokens .token').first().dragTo(card.locator('button.slot').first());
-    dragged = await card
-      .locator('button.slot.filled')
-      .first()
-      .waitFor({ timeout: 3000 })
-      .then(() => true)
-      .catch(() => false);
-    await card.getByRole('button', { name: /^Remove / }).first().click().catch(() => {});
+    // Real drag and drop, once: a value dragged onto a row fills it. Then empty
+    // the row again, so the rest of the answer starts from a clean question.
+    dragged = await dragFirstValue(card);
+    if (dragged) await card.getByRole('button', { name: /^Remove / }).first().click({ timeout: 5000 });
   }
   const format = await answer(card);
   formats.add(format);
