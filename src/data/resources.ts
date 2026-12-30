@@ -363,8 +363,8 @@ export const OFFICIAL_RESOURCES: OfficialResource[] = [
   },
   {
     id: 'doc-ai-search',
-    title: 'Azure AI Search',
-    description: 'Vector and hybrid search, semantic ranking and agentic retrieval - the engine underneath Foundry IQ.',
+    title: 'Foundry IQ (Azure AI Search) documentation',
+    description: 'Vector and hybrid search, semantic ranking and agentic retrieval. Microsoft renamed Azure AI Search to Foundry IQ in November 2026.',
     url: 'https://learn.microsoft.com/azure/search/',
     category: 'tools',
     badge: 'Documentation',

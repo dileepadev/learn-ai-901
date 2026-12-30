@@ -88,7 +88,12 @@ export const ragFoundryIq: Module = {
       blocks: [
         {
           t: 'p',
-          md: '**Foundry IQ** is the managed knowledge layer that gives an agent a single endpoint to your organisation\'s data. It is built on Azure AI Search, but you configure it in Foundry rather than managing indexes directly.',
+          md: '**Foundry IQ** is the managed knowledge layer that gives an agent a single endpoint to your organisation\'s data. You configure knowledge bases in Foundry rather than managing search indexes directly.',
+        },
+        {
+          t: 'changed',
+          title: 'Azure AI Search is now called Foundry IQ',
+          body: 'In **November 2026** Microsoft renamed **Azure AI Search** to **Foundry IQ**. The portals and documentation show it as *Foundry IQ (Azure AI Search)*. The service itself is unchanged, and endpoints, SDK packages and role names such as *Search Index Data Reader* keep the old wording. Older notes describe Foundry IQ as a separate layer built on Azure AI Search.',
         },
         {
           t: 'key',
@@ -118,7 +123,7 @@ export const ragFoundryIq: Module = {
         },
         {
           t: 'p',
-          md: 'Release status is mixed, so read questions carefully: extractive retrieval at minimal effort is generally available, while model-based query planning and answer synthesis are still in preview. For agents, Microsoft recommends returning **extractive data** and letting the agent write the answer.',
+          md: 'Extractive retrieval, model-based query planning and answer synthesis are all generally available. Some knowledge sources are not: remote SharePoint, for example, is still in preview. For agents, Microsoft recommends returning **extractive data** and letting the agent write the answer.',
         },
         {
           t: 'trap',
