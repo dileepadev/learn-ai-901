@@ -83,7 +83,7 @@ export const foundryPlatform: Module = {
           t: 'list',
           items: [
             '**Foundry projects do not require an AI hub.** Serverless API deployments explicitly do not need one.',
-            'Hubs still exist for **selected use cases** - prompt flow, Azure Machine Learning capabilities, and some open-source model hosting and fine-tuning. Managed compute (preview) now also runs directly in Foundry projects.',
+            'Hubs still exist for **selected use cases** - prompt flow, Azure Machine Learning capabilities, and some open-source model hosting and fine-tuning. Managed compute now also runs directly in Foundry projects.',
             'Under the covers: a Foundry resource is `Microsoft.CognitiveServices/accounts` of kind `AIServices`; a Foundry project is a **subresource** of it (`.../accounts/projects`).',
             'A hub is `Microsoft.MachineLearningServices/workspaces` of kind `hub` - a different resource provider entirely.',
           ],

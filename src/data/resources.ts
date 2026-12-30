@@ -250,7 +250,7 @@ export const OFFICIAL_RESOURCES: OfficialResource[] = [
   {
     id: 'deployment-overview',
     title: 'Deployment overview for Foundry Models',
-    description: 'Serverless API versus managed compute (preview), the deployment types, and when instant access (preview) lets you skip deploying.',
+    description: 'The three deployment options, the deployment types inside Serverless API, and when instant access (preview) lets you skip deploying.',
     url: 'https://learn.microsoft.com/azure/foundry/concepts/deployments-overview',
     category: 'foundry',
     badge: 'Documentation',
