@@ -83,6 +83,7 @@ The first public release.
 
 - Lessons and comparisons no longer claim to know what the exam asks.
 - The agent code questions use the current SDK pattern, with the client bound to the agent by name.
+- Italic text inside bold text no longer shows raw asterisks.
 - Marking a lesson complete updates the page with current Svelte versions.
 - Dependencies updated, clearing 10 of 16 known vulnerabilities, including the critical one.
 - In a practice exam, a build list with only some steps placed, or a "Choose 2" with one pick, no
