@@ -5,7 +5,7 @@ export const foundations: Module = {
   order: 1,
   title: 'AI workloads: what to use when',
   summary:
-    'Learn the six AI workloads and how to route any scenario to the right one - the single most tested skill on this exam.',
+    'Learn the six AI workloads and how to route any scenario to the right one - the skill every other topic builds on.',
   topic: 'ai-workloads',
   minutes: 18,
   priority: 'high',
@@ -110,7 +110,7 @@ export const foundations: Module = {
         { t: 'check', qid: 'wl-043' },
         {
           t: 'p',
-          md: 'Some scenarios need **more than one** workload. A hands-free assistant that listens, answers aloud and places an order is speech (or a multimodal audio model) *plus* agentic AI. Case-style questions on the exam often combine two.',
+          md: 'Some scenarios need **more than one** workload. A hands-free assistant that listens, answers aloud and places an order is speech (or a multimodal audio model) *plus* agentic AI. Read a scenario to the end before you settle on one.',
         },
         { t: 'check', qid: 'wl-044' },
       ],
@@ -122,7 +122,7 @@ export const foundations: Module = {
         {
           t: 'changed',
           title: 'Cognitive Services → Azure AI services → Foundry Tools',
-          body: 'The prebuilt AI capabilities are now presented as **Foundry Tools**: Azure **Language** in Foundry Tools, Azure **Speech** in Foundry Tools, Azure **Vision** in Foundry Tools, Azure **Content Understanding** in Foundry Tools. Expect the current names in exam wording; older AI-900 material uses "Cognitive Services".',
+          body: 'The prebuilt AI capabilities are now presented as **Foundry Tools**: Azure **Language** in Foundry Tools, Azure **Speech** in Foundry Tools, Azure **Vision** in Foundry Tools, Azure **Content Understanding** in Foundry Tools. Learn the current names; older AI-900 material uses "Cognitive Services".',
         },
         {
           t: 'key',

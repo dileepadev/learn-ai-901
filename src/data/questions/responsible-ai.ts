@@ -3,9 +3,8 @@ import type { AuthoredQuestion } from '../types';
 /**
  * Topic: Describe principles of responsible AI (~18% of the exam).
  *
- * The exam almost never asks "list the six principles". It gives you a
- * scenario and asks which principle it maps to - so most of these questions
- * are scenario-to-principle mappings, including the pairs people confuse.
+ * Most of these questions give a scenario and ask which principle it maps to,
+ * including the pairs people confuse. Listing the six is not the skill.
  */
 export const responsibleAiQuestions: AuthoredQuestion[] = [
   {

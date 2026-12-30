@@ -2,7 +2,7 @@
   /**
    * Same user question, four different system messages. The replies are
    * hand-written rather than generated - the point is to show how much of the
-   * output a system prompt controls, which is the examinable idea.
+   * output a system prompt controls.
    */
   const USER = 'My order #4471 has not arrived. What do I do?';
 
