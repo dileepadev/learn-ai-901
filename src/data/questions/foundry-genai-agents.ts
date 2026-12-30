@@ -844,7 +844,7 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
       label: 'What is Foundry IQ?',
       url: 'https://learn.microsoft.com/azure/foundry/agents/concepts/what-is-foundry-iq',
       quote:
-        'Foundry IQ is a managed knowledge layer for enterprise data. It connects structured and unstructured data across Azure, SharePoint, OneLake, and the web so agents can access permission-aware knowledge.',
+        'Foundry IQ provides knowledge retrieval APIs that connect structured and unstructured data across Azure, SharePoint, OneLake, and the web so agents can access permission-aware knowledge.',
     },
     tags: ['rag', 'foundry-iq', 'currency'],
   },
@@ -929,7 +929,7 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
     explanation:
       'A 90-page handbook embedded as one vector represents everything and therefore nothing. Chunked passages give precise matches and fit comfortably in the prompt. Foundry IQ automates chunking and embedding for indexed knowledge sources.',
     reference: {
-      label: 'RAG in Azure AI Search',
+      label: 'RAG and generative AI - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/retrieval-augmented-generation-overview',
       quote:
         'During indexing, use chunking to subdivide large documents so that portions can be matched on independently. Include a vectorization step to create embeddings used for vector queries.',
@@ -1067,7 +1067,7 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
     explanation:
       'Vector search matches on semantics rather than exact words, so "how much holiday do I get" retrieves a passage titled "Annual leave entitlement". Hybrid search combines vector and keyword matching for the best of both.',
     reference: {
-      label: 'Vector search overview - Azure AI Search',
+      label: 'Vector search overview - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/vector-search-overview',
       quote:
         'Vector search is an information retrieval approach that supports indexing and querying over numeric representations of content. Because the content is numeric rather than plain text, matching is based on vectors that are most similar to the query vector.',
@@ -1404,10 +1404,10 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
     explanation:
       'Knowledge sources are either **indexed** - ingested into a search index with automatic chunking, vectorising and permission sync (Blob Storage, OneLake, SharePoint, an existing index) - or **remote**, queried live with nothing stored (SharePoint through the Copilot Retrieval API, the web through Grounding with Bing).',
     reference: {
-      label: 'What is a knowledge source? - Azure AI Search',
+      label: 'What is a knowledge source? - Foundry IQ (Azure AI Search)',
       url: 'https://learn.microsoft.com/azure/search/agentic-knowledge-source-overview',
       quote:
-        "A remote knowledge source connects directly to an external platform. Content is never ingested into Azure AI Search. Instead, it's retrieved at query time via each platform's native APIs.",
+        "A remote knowledge source connects directly to an external platform. Content is never ingested into Foundry IQ. Instead, it's retrieved at query time via each platform's native APIs.",
     },
     tags: ['foundry-iq', 'rag', 'currency'],
   },
