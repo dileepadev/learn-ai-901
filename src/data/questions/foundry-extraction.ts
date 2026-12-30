@@ -241,7 +241,7 @@ export const foundryExtractionQuestions: AuthoredQuestion[] = [
         id: 'c',
         text: 'A newly generated video that summarises the original',
         correct: false,
-        why: 'Generation is Sora\'s job.',
+        why: 'Creating new video is the job of a video generation model.',
       },
       {
         id: 'd',

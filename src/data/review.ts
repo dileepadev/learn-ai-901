@@ -79,7 +79,7 @@ export const FLASHCARDS: Flashcard[] = [
   { id: 'fc-ts-7', topic: 'foundry-text-speech', priority: 'medium', front: 'Voice Live', back: 'A fully managed **speech-to-speech API** with noise suppression, echo cancellation and turn detection built in. Voice-based prompt agents run on it, with either a native realtime model or a cascade.' },
 
   /* ---- Vision ---- */
-  { id: 'fc-fv-1', topic: 'foundry-vision', priority: 'high', front: 'Current image generation models in Foundry', back: 'The **GPT-image series**: `gpt-image-2.5-sunburst`, `gpt-image-2.5-flare`, `gpt-image-2`, plus `gpt-image-1.5`, `-1` and `-1-mini` in limited access preview. `dall-e-3` was **retired on 4 March 2026**. Video: **Sora 2** (preview).' },
+  { id: 'fc-fv-1', topic: 'foundry-vision', priority: 'high', front: 'Current image generation models in Foundry', back: 'The **GPT-image series**: `gpt-image-2.5-sunburst`, `gpt-image-2.5-flare`, `gpt-image-2`, plus `gpt-image-1.5`, `-1` and `-1-mini` in limited access preview. `dall-e-3` was **retired on 4 March 2026**. Video: models from other providers, such as **fal** and **NVIDIA Cosmos** - Sora 2 has been retired too.' },
   { id: 'fc-fv-2', topic: 'foundry-vision', priority: 'high', front: 'Face detection vs. face identification', back: 'Detection (where the faces are) is broadly available. **Identification and verification are Limited Access.** Emotion and gender inference were retired.' },
   { id: 'fc-fv-3', topic: 'foundry-vision', priority: 'high', front: 'How diffusion models generate an image', back: 'Start from **noise**, iteratively **denoise** conditioned on the prompt. Nothing is retrieved or looked up.' },
   { id: 'fc-fv-4', topic: 'foundry-vision', priority: 'medium', front: 'Sending an image to a multimodal model', back: 'A **user message with both a text content item and an image content item** (URL or base64). No pre-upload step.' },
@@ -277,7 +277,7 @@ export const QUICK_FACTS: QuickFact[] = [
   { id: 'qf-12', topic: 'ai-workloads', priority: 'medium', fact: '"Which specific aspect did they dislike?" ⇒ **opinion mining**, not sentiment.' },
   { id: 'qf-13', topic: 'foundry-extraction', priority: 'medium', fact: 'Segmentation in Content Understanding = **logical sections**, not pixel masks.' },
   { id: 'qf-14', topic: 'foundry-text-speech', priority: 'medium', fact: 'SSML is **synthesis only**. It never affects recognition.' },
-  { id: 'qf-15', topic: 'foundry-vision', priority: 'medium', fact: 'Image generation is the **GPT-image series** - `dall-e-3` was retired on 4 March 2026. Video is **Sora 2** (preview).' },
+  { id: 'qf-15', topic: 'foundry-vision', priority: 'medium', fact: 'Image generation is the **GPT-image series** - `dall-e-3` was retired on 4 March 2026. **Sora 2** followed on 2 November 2026, so video comes from other providers, such as fal and NVIDIA Cosmos.' },
   { id: 'qf-16', topic: 'foundry-genai-agents', priority: 'medium', fact: 'Prompt agents have **no compute to manage**; hosted agents pay for container compute.' },
   { id: 'qf-17', topic: 'ai-workloads', priority: 'medium', fact: 'Archived files in storage ⇒ **batch** transcription. Live ⇒ **real-time**.' },
   { id: 'qf-18', topic: 'responsible-ai', priority: 'medium', fact: '"Nobody can overturn the decision" ⇒ **accountability**, not transparency.' },
