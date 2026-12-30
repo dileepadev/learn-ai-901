@@ -63,7 +63,8 @@ app treats as current, and older material usually gets wrong:
   citations.
 - **Azure Content Understanding** across documents, images, audio and video - analyzers, the
   Extract / Classify / Generate field methods, and confidence-driven straight-through processing.
-- The **GPT-image** series and **Sora 2**: DALL·E 3 was retired on 4 March 2026. Image Analysis
+- The **GPT-image** series for images. DALL·E 3 was retired on 4 March 2026 and Sora 2 on
+  2 November 2026, so video now comes from other providers, such as fal and NVIDIA. Image Analysis
   4.0 is deprecated, and several Azure Language features retire on 31 March 2029.
 - Current naming: **Foundry Tools**, not Cognitive Services.
 

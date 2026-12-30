@@ -1207,39 +1207,39 @@ export const foundryScenarioQuestions: AuthoredQuestion[] = [
     kind: 'exam',
     scenario:
       'A campaign needs a short generated video from a written treatment, for internal review only.',
-    prompt: 'What should the team know before planning around it?',
+    prompt: 'How should the team produce it in Microsoft Foundry?',
     options: [
       {
         id: 'a',
-        text: 'Sora 2 is in preview, so preview terms and availability apply',
+        text: 'Deploy a video generation model from the catalog and test prompts in the playground',
         correct: true,
       },
       {
         id: 'b',
-        text: 'Video generation is generally available, with a full SLA',
+        text: 'Deploy Sora 2, the current OpenAI video model, and call it from the playground',
         correct: false,
-        why: 'It is in preview.',
+        why: 'Sora 2 has been retired. Its last version went on 2 November 2026, so tutorials that use it no longer work.',
       },
       {
         id: 'c',
-        text: 'Video generation is not available on Azure in any form',
-        correct: false,
-        why: 'It is available, in preview.',
-      },
-      {
-        id: 'd',
-        text: 'gpt-image-2 can produce a short clip as well as stills',
+        text: 'Deploy gpt-image-2 and set the length of the clip in seconds',
         correct: false,
         why: 'The GPT-image models produce still images, however high the resolution.',
       },
+      {
+        id: 'd',
+        text: 'Send the written treatment to an Azure Content Understanding video analyzer',
+        correct: false,
+        why: 'A video analyzer extracts information from video that already exists. It does not create any.',
+      },
     ],
     explanation:
-      'The study guide says most questions cover generally available features, but preview features may appear when they are commonly used. Previews come without a service-level agreement.',
+      'Pick a **video generation model** in the model catalog, deploy it, then try prompts in the playground, where you can also set the dimensions and duration. A good prompt describes what the video should show.',
     reference: {
-      label: 'Sora 2 video generation overview (preview)',
-      url: 'https://learn.microsoft.com/azure/foundry/openai/concepts/video-generation',
+      label: 'Video generation models - Microsoft Learn training',
+      url: 'https://learn.microsoft.com/training/modules/get-started-vision-azure/4-video-generation',
       quote:
-        'Sora 2 video generation is currently in preview.',
+        'Once you deploy an appropriate video generation model, you can test it in the Foundry portal playground. In the playground, you can also specify parameters like video dimensions and duration.',
     },
     tags: ['vision', 'video-generation', 'currency'],
   },
