@@ -47,8 +47,8 @@ export function inlineMarkdown(input: string): string {
     return `<a href="${safe}"${attrs}>${text}</a>`;
   });
 
-  // **bold** then *italic*
-  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // **bold**, which may contain *italic*, then *italic*
+  out = out.replace(/\*\*((?:[^*]|\*(?!\*))+)\*\*/g, '<strong>$1</strong>');
   out = out.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
 
   // Restore code spans.

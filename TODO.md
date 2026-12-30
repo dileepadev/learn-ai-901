@@ -7,7 +7,9 @@ This file tracks tasks, improvements, and features planned for upcoming updates 
 
 ## Upcoming Tasks
 
-Currently, there are no specific tasks available for the next release.
+- [ ] Replace the Svelte syntax deprecated in 5.63 (`class:` directives and `{@const}`), and the two
+      `aria-label` attributes on paragraphs that `svelte-check` warns about.
+- [ ] Clear the 6 remaining `npm audit` findings once `svgo` has a compatible fix.
 
 <!-- Example Task List Format
 
