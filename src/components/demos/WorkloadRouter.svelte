@@ -1,7 +1,7 @@
 <script lang="ts">
   /**
-   * Rapid-fire scenario routing. This is the single most transferable skill on
-   * the exam, so it gets its own drill rather than another table to read.
+   * Rapid-fire scenario routing. Every other topic builds on this skill,
+   * so it gets its own drill rather than another table to read.
    */
   interface Item {
     scenario: string;
@@ -108,7 +108,7 @@
       <p class="big">{score} / {ITEMS.length}</p>
       <p class="muted">
         {score === ITEMS.length
-          ? 'Perfect. Routing is the skill that carries the most questions on this exam.'
+          ? 'Perfect. Every other topic builds on this skill.'
           : score >= ITEMS.length * 0.7
             ? 'Solid. Re-run it until the routing is automatic.'
             : 'Worth another pass - read each scenario for what goes in and what must come out.'}

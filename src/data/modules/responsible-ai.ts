@@ -5,7 +5,7 @@ export const responsibleAi: Module = {
   order: 3,
   title: 'Responsible AI: the six principles',
   summary:
-    'Worth roughly 18% of the exam and almost entirely scenario-matching. Learn to map any situation to a principle in one read.',
+    'Worth roughly 18% of the exam. Learn to map any situation to a principle in one read.',
   topic: 'responsible-ai',
   minutes: 21,
   priority: 'high',
@@ -23,7 +23,7 @@ export const responsibleAi: Module = {
       blocks: [
         {
           t: 'p',
-          md: 'The exam rarely asks you to *list* the principles. It gives you a situation and asks which principle applies. So learn each one as a **question you ask about a system**.',
+          md: 'Being able to *list* the principles is not enough. The skill is to look at a situation and see which principle applies, so learn each one as a **question you ask about a system**.',
         },
         {
           t: 'table',

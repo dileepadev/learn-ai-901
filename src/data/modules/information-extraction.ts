@@ -60,7 +60,7 @@ export const informationExtraction: Module = {
         {
           t: 'key',
           title: 'Always check prebuilt first',
-          body: 'A common exam pattern offers "build a custom analyzer from scratch" when a domain-specific prebuilt already targets exactly that document type. Start prebuilt; go custom only when fields are missing.',
+          body: 'Building a custom analyzer from scratch is wasted effort when a domain-specific prebuilt already targets exactly that document type. Start prebuilt; go custom only when fields are missing.',
           priority: 'high',
         },
         {

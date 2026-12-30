@@ -104,7 +104,7 @@ export const COMPARISONS: Comparison[] = [
     id: 'cmp-agent-types',
     title: 'The three agent types',
     topic: 'foundry-genai-agents',
-    hook: 'New terminology since AI-900 and very likely to be tested.',
+    hook: 'New terminology since AI-900.',
     headers: ['Dimension', 'Prompt agent', 'Voice-based prompt agent', 'Hosted agent'],
     rows: [
       ['You provide', 'Configuration only', 'Configuration, plus voice and audio settings', 'Your own code and framework'],
@@ -165,13 +165,13 @@ export const COMPARISONS: Comparison[] = [
     id: 'cmp-cu-di',
     title: 'Content Understanding vs. Document Intelligence',
     topic: 'foundry-extraction',
-    hook: 'AI-901 emphasises Content Understanding, but the split is fair game.',
+    hook: 'The skills measured name Content Understanding, not Document Intelligence.',
     headers: ['Dimension', 'Content Understanding', 'Document Intelligence'],
     rows: [
       ['Modalities', 'Documents, images, audio, video', 'Documents only'],
       ['Approach', 'Generative, schema you declare', 'Specialist document models'],
       ['Strength', 'Breadth; custom schemas with no training', 'OCR, layout, tables, selection marks'],
-      ['Exam emphasis', 'Primary - four objectives', 'Background knowledge'],
+      ['In the skills measured', 'Yes - four objectives', 'Not named'],
     ],
     bottomLine: 'Audio or video anywhere in the requirement ⇒ Content Understanding. Deep document OCR and layout ⇒ Document Intelligence.',
   },
@@ -179,7 +179,7 @@ export const COMPARISONS: Comparison[] = [
     id: 'cmp-rag-ft',
     title: 'RAG vs. fine-tuning',
     topic: 'model-components',
-    hook: 'A reliable exam question with a one-line rule.',
+    hook: 'Easy to confuse, with a one-line rule.',
     headers: ['Dimension', 'RAG', 'Fine-tuning'],
     rows: [
       ['Changes', 'What is in the prompt', 'The model weights'],
@@ -250,7 +250,7 @@ export const COMPARISONS: Comparison[] = [
     id: 'cmp-model-params',
     title: 'Classic vs. reasoning model parameters',
     topic: 'model-components',
-    hook: 'The exam still asks what `temperature` does - and current models may refuse it.',
+    hook: 'Current reasoning models refuse `temperature`, but other models still use it.',
     headers: ['Parameter', 'Non-reasoning models (such as `gpt-4.1`)', 'Reasoning models (such as the GPT-5 series)'],
     rows: [
       ['`temperature`, `top_p`', 'Supported - tune one, not both', 'Rejected'],

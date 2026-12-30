@@ -3,7 +3,7 @@
    * Approximate tokenizer. It is not the real BPE vocabulary - it is a
    * heuristic that produces the *shape* real tokenization has: whitespace and
    * punctuation split off, long words break into pieces, and a token averages
-   * about four characters. That is all the exam requires you to internalise.
+   * about four characters. That is enough to build the right intuition.
    */
   let text = $state('Microsoft Foundry makes deploying generative AI models straightforward.');
 
@@ -83,7 +83,7 @@
   </dl>
 
   <p class="tiny subtle note">
-    Approximate, for intuition. The exam-relevant facts: a token is roughly 4 characters or ¾ of a
+    Approximate, for intuition. Worth remembering: a token is roughly 4 characters or ¾ of a
     word in English, long words split into several tokens, and tokens are the unit models read,
     generate and bill in.
   </p>

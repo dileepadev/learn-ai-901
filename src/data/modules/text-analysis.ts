@@ -51,7 +51,7 @@ export const textAnalysis: Module = {
     },
     {
       id: 'confusions',
-      title: 'The two distinctions that get tested',
+      title: 'Two distinctions that are easy to confuse',
       blocks: [
         {
           t: 'trap',
