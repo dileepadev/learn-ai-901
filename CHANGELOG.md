@@ -11,8 +11,14 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-31
+
+The first public release.
+
 ### Added
 
+- A check that every quote and link still matches Microsoft Learn (`npm run test:quotes`), and a
+  workflow that runs the content checks, build and smoke suite on every pull request.
 - The question formats of Microsoft's practice assessment, adapted to this site's design: Yes/No
   statement sets, sentences and code to complete from dropdowns, drag and drop, and build lists,
   plus 20 new questions in the two new formats.
@@ -26,7 +32,7 @@ Changes are organized into the following categories:
   report the score by exam section and by topic. A review screen filters by answered, unanswered
   and marked.
 - Every question now shows a passage from Microsoft Learn after you answer, quoted word for word
-  from the page that backs up the answer, with a link to it. All 217 quotes were checked against
+  from the page that backs up the answer, with a link to it. All 257 quotes were checked against
   their pages, and the build rejects a question without one.
 - A static, printable cram sheet, and a lesson quiz page for every lesson (`/learn/<id>/quiz/`).
 - Resumable practice exams: the attempt is saved after every answer, the timer runs against a
@@ -65,9 +71,9 @@ Changes are organized into the following categories:
   key facts, traps and changes. Light and dark themes, with the system mono for code.
 - Lessons are prerendered HTML; only knowledge checks, demos and progress hydrate. The question
   bank loads on demand, cutting JavaScript per page from 115 to 138 KB gzipped to 29 to 44 KB.
-- Content brought up to date with Microsoft Learn: three agent types, managed compute and instant
-  access in preview, reasoning model parameters, guardrails, Foundry role names, the GPT-image
-  series after the DALL·E 3 retirement, content provenance, and Content Understanding analyzers.
+- Content brought up to date with Microsoft Learn: three agent types, three deployment
+  options, instant access in preview, the renaming of Azure AI Search to Foundry IQ, reasoning model parameters, guardrails, Foundry role names, the GPT-image
+  series after the DALL·E 3 retirement, video models after the Sora 2 retirement, content provenance, and Content Understanding analyzers.
 - Every question now has a reference link, and option lengths were rebalanced across more than
   120 questions so that length is a much weaker clue to the right answer.
 - Practice exam results report percent correct, with a note that Microsoft's 700 is a scaled
@@ -75,6 +81,10 @@ Changes are organized into the following categories:
 
 ### Fixed
 
+- Lessons and comparisons no longer claim to know what the exam asks.
+- The agent code questions use the current SDK pattern, with the client bound to the agent by name.
+- Marking a lesson complete updates the page with current Svelte versions.
+- Dependencies updated, clearing 10 of 16 known vulnerabilities, including the critical one.
 - In a practice exam, a build list with only some steps placed, or a "Choose 2" with one pick, no
   longer counts as answered, so the answered count, review screen and finish warning are right,
   and an unfinished question is no longer logged as wrong. Attempts saved earlier still resume.
@@ -100,4 +110,5 @@ Changes are organized into the following categories:
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
-[Unreleased]: https://github.com/dileepadev/learn-ai-901/branches
+[Unreleased]: https://github.com/dileepadev/learn-ai-901/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/dileepadev/learn-ai-901/releases/tag/v0.1.0

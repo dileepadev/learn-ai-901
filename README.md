@@ -25,7 +25,7 @@ Everything is static. Progress lives in your browser. No backend, no account, no
 | **Code questions** | 20 questions on Python SDK code, 17 of them with a snippet to complete or read, following the code in the official training units and Microsoft Learn quickstarts: Speech, chat and agent clients, vision, text analysis and Content Understanding. Every class and method in them, right or wrong, is real |
 | **Practice exam** | 45 questions in 45 minutes (or a 15-question mini exam), weighted like the blueprint, nothing marked until the end, mark for review, a review screen that filters by answered, unanswered and marked, a wall-clock timer, and an attempt saved after every answer so a reload can be resumed. Multi-part questions earn a point for each correct part, as on the real exam, and the report breaks your score down by exam section and by topic |
 | **Rapid review** | 78 flashcards with their own review schedule, 11 comparison drills with hidden cells, and 23 one-line facts |
-| **Cram sheet** | 20 key facts, 14 exam traps and 17 renamed-or-retired notes in one printable pass, for the final day |
+| **Cram sheet** | 20 key facts, 14 exam traps and 18 renamed-or-retired notes in one printable pass, for the final day |
 | **Study plan** | A three-day sprint: lesson and exam steps tick themselves off, and you tick the rest |
 
 ### The dashboard answers one question
@@ -96,10 +96,11 @@ npm run dev          # http://localhost:4321/learn-ai-901/
 | `npm run preview` | Serve the production build locally |
 | `npm run check` | Type-check `.astro` and `.svelte` files |
 | `npm run test:smoke` | Drive the built site in a headless browser and verify the whole learning loop |
+| `npm run test:quotes` | Check every quote and link against the live Microsoft Learn pages |
 
 `test:smoke` needs the preview server running and a local Chrome or Chromium (set `CHROME_PATH`
-if it is not on a standard path). It walks the dashboard, a lesson, a quiz, practice, the exam
-exam, rapid review, the cram sheet, the plan, progress and resources - 80 checks, including
+if it is not on a standard path). It walks the dashboard, a lesson, a quiz, practice, a practice
+exam, rapid review, the cram sheet, the plan, progress and resources - 102 checks, including
 server-rendered HTML, persistence, resuming an exam, keyboard answering, theme switching and
 phone layouts. Worth running after editing content or components.
 
@@ -147,7 +148,7 @@ src/
 │   ├── types.ts          #   Content model + progress schema
 │   ├── exam.ts           #   Exam metadata, topics, and weights
 │   ├── modules/          #   12 lessons, authored as typed block arrays
-│   ├── questions/        #   217 questions, one file per topic + two scenario banks
+│   ├── questions/        #   257 questions, one file per topic + two scenario banks
 │   ├── review.ts         #   Flashcards, comparisons, quick facts
 │   ├── resources.ts      #   Official links, each one checked
 │   └── roadmap.ts        #   The three-day sprint plan and exam-day tips
@@ -237,6 +238,6 @@ only when a practice session or exam starts. Pages load 29 to 44 KB of gzipped J
 
 ## Licence
 
-Study content and code in this repository are provided as-is for personal exam preparation.
+Released under the [MIT Licence](LICENSE).
 Microsoft, Azure, and AI-901 are trademarks of Microsoft Corporation; this is an independent
 study aid and is not affiliated with or endorsed by Microsoft.
