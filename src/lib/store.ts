@@ -131,7 +131,15 @@ function hydrate(): void {
     // Corrupt or unreadable storage: start clean rather than crashing the app.
     state = emptyProgress();
   }
-  snapshot = { ...state };
+  snapshot = copyOf(state);
+}
+
+/**
+ * A full copy, not a shallow one. Updates change `state` in place, and Svelte
+ * skips a redraw when a nested record is still the same object.
+ */
+function copyOf(p: Progress): Progress {
+  return JSON.parse(JSON.stringify(p));
 }
 
 /* ------------------------------------------------------------------ *
@@ -164,7 +172,7 @@ function persist(): void {
 }
 
 function notify(): void {
-  snapshot = { ...state };
+  snapshot = copyOf(state);
   for (const fn of subscribers) fn(snapshot);
 }
 
