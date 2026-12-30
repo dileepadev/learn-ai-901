@@ -427,12 +427,12 @@ export const codeQuestions: AuthoredQuestion[] = [
       `from openai import OpenAI`,
       ``,
       `client = OpenAI(`,
-      `    base_url=f"{os.environ['AZURE_OPENAI_ENDPOINT']}/openai",`,
+      `    base_url=f"{os.environ['AZURE_OPENAI_ENDPOINT']}",`,
       `    api_key=os.environ["AZURE_OPENAI_API_KEY"]`,
       `)`,
       ``,
       `response = client.___.create(`,
-      `    model=os.environ["DEPLOYMENT_NAME"],`,
+      `    model=os.environ["MODEL_DEPLOYMENT_NAME"],`,
       `    input=[{"role": "___", "content": "You're a helpful assistant."},`,
       `           {"role": "user", "content": "Summarize the key points from our release notes in 3 bullets."}],`,
       `    max_output_tokens=300,`,
@@ -503,7 +503,7 @@ export const codeQuestions: AuthoredQuestion[] = [
       label: 'Using a generative AI model - Microsoft Learn training',
       url: 'https://learn.microsoft.com/training/modules/get-started-with-generative-ai-and-agents/3-using-generative-ai-models',
       quote:
-        'Unlike the user prompt, which is the end-user request or question (example: Where should I travel?), a System prompt sets behavior, tone, tools, and guardrails for the assistant.',
+        'Unlike the user prompt, which is the end-user request or question (example: Where should I travel?), Instructions (often referred to as a system prompt) set behavior, tone, tools, and constraints for the model.',
     },
     tags: ['code', 'responses-api', 'sdk'],
   },
@@ -906,9 +906,10 @@ export const codeQuestions: AuthoredQuestion[] = [
     explanation:
       'Pass `tools=[{"type": "image_generation"}]` to `client.responses.create`. The image comes back as **base64** text on the `image_generation_call` output item, so decode it with `base64.b64decode` before writing the bytes.',
     reference: {
-      label: 'Image generation models - Microsoft Learn training',
-      url: 'https://learn.microsoft.com/training/modules/get-started-vision-azure/3-image-generation',
-      quote: 'Base64 encoding converts binary data into safe ASCII text, allows binary files to be embedded inside JSON or URLs.',
+      label: 'Use the image generation tool (preview) - Foundry Agent Service',
+      url: 'https://learn.microsoft.com/azure/foundry/agents/how-to/tools/image-generation',
+      quote:
+        'The response JSON includes an image_generation_call output item with a result field containing base64-encoded image data',
     },
     tags: ['code', 'image-generation', 'responses-api'],
   },

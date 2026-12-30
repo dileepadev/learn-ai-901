@@ -260,9 +260,10 @@ export const foundryVisionQuestions: AuthoredQuestion[] = [
     explanation:
       'Images are binary, but a JSON response is text, so the image arrives as **base64** text. The app finds the image generation call in the output, decodes the base64 string, and writes the bytes to a file.',
     reference: {
-      label: 'Image generation models - Microsoft Learn training',
-      url: 'https://learn.microsoft.com/training/modules/get-started-vision-azure/3-image-generation',
-      quote: 'Base64 encoding converts binary data into safe ASCII text, allows binary files to be embedded inside JSON or URLs.',
+      label: 'Use the image generation tool (preview) - Foundry Agent Service',
+      url: 'https://learn.microsoft.com/azure/foundry/agents/how-to/tools/image-generation',
+      quote:
+        'The response JSON includes an image_generation_call output item with a result field containing base64-encoded image data',
     },
     tags: ['vision', 'image-generation', 'sdk'],
   },

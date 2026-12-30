@@ -430,7 +430,7 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
       label: 'Role-based access control for Microsoft Foundry',
       url: 'https://learn.microsoft.com/azure/foundry/concepts/rbac-foundry',
       quote:
-        'RBAC roles apply when you authenticate using Microsoft Entra ID. If you use key-based authentication instead, the key grants full access without role restrictions. Microsoft recommends using Entra ID authentication for improved security and granular access control.',
+        'RBAC roles apply when you authenticate by using Microsoft Entra ID. If you use key-based authentication instead, the key grants full access without role restrictions. Microsoft recommends using Entra ID authentication for improved security and granular access control.',
     },
     tags: ['sdk', 'auth', 'security'],
   },
