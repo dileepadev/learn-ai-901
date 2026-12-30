@@ -415,7 +415,7 @@ export const modelComponentQuestions: AuthoredQuestion[] = [
       },
     ],
     explanation:
-      'Foundry offers two deployment options: **Serverless API** (preferred - Microsoft hosts the model, you are billed per token or for reserved PTUs, and it supports the full range of deployment types, content filtering and private networking) and **managed compute**, in preview (dedicated GPUs for open-source and custom models, billed by the hour).',
+      'Foundry offers three deployment options: **Serverless API** (preferred - Microsoft hosts the model, you are billed per token or for reserved PTUs, and it supports the full range of deployment types, content filtering and private networking), **managed compute** (dedicated GPUs for open-source and custom models, billed by the hour) and **Foundry Local on Azure Local**, in preview (eligible models on clusters you own).',
     reference: {
       label: 'Deployment overview for Microsoft Foundry Models',
       url: 'https://learn.microsoft.com/azure/foundry/concepts/deployments-overview',
@@ -488,9 +488,9 @@ export const modelComponentQuestions: AuthoredQuestion[] = [
       },
       {
         id: 'c',
-        text: 'Managed compute',
+        text: 'The Developer deployment type',
         correct: false,
-        why: 'Managed compute uses global data processing.',
+        why: 'Developer deployments are only for evaluating fine-tuned models, and they come with no data residency guarantee.',
       },
       {
         id: 'd',
@@ -527,7 +527,7 @@ export const modelComponentQuestions: AuthoredQuestion[] = [
         id: 'b',
         text: 'Both are billed per token, at the same rate for every model',
         correct: false,
-        why: 'Managed compute runs on dedicated VMs you keep alive, so you pay for uptime whether or not requests arrive.',
+        why: 'Managed compute is billed by the hour for dedicated GPU capacity, however many tokens you use.',
       },
       {
         id: 'c',

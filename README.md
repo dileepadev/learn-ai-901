@@ -52,9 +52,9 @@ app treats as current, and older material usually gets wrong:
 - **Prompt agents, voice-based prompt agents and hosted agents** - the three agent types in
   Foundry Agent Service - plus calling the Responses API directly for an ephemeral agent, and
   **toolboxes** for shared tools.
-- **Two deployment options** (Serverless API, and managed compute in preview), with provisioned
-  throughput as a deployment *type* rather than a third option, and **instant access** (preview)
-  removing the deployment step for supported models.
+- **Three deployment options** (Serverless API, managed compute, and Foundry Local on Azure Local in
+  preview), with provisioned throughput as a deployment *type* rather than an option, and **instant
+  access** (preview) removing the deployment step for supported models.
 - **Reasoning models** such as the GPT-5 series, which reject `temperature` and `top_p` and are
   steered with `reasoning_effort` instead.
 - **Guardrails** checked at user input, tool calls, tool responses and output, and the renamed
