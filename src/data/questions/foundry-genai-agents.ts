@@ -1362,12 +1362,12 @@ export const foundryGenAiQuestions: AuthoredQuestion[] = [
       },
     ],
     explanation:
-      'Voice-based prompt agents (preview) are managed agents for spoken conversations: you configure the model, instructions, voice, audio settings and tools, and Foundry runs the agent over Voice Live, which handles speech recognition, turn-taking and speech synthesis. Phone channels such as Teams Phone and Twilio can connect to it.',
+      'Voice-based prompt agents are managed agents for spoken conversations: you configure the model, instructions, voice, audio settings and tools, and Foundry runs the agent over Voice Live, which handles speech recognition, turn-taking and speech synthesis. Phone channels such as Teams Phone and Twilio can connect to it.',
     reference: {
       label: 'Agents in Microsoft Foundry',
       url: 'https://learn.microsoft.com/azure/foundry/agents/overview',
       quote:
-        'Voice-based prompt agents: managed real-time voice agents. Configure the model, instructions, audio, and tools, then connect to the agent through Voice Live.',
+        'Voice-based prompt agents: real-time voice agents whose orchestration Foundry manages. Configure the model, instructions, audio, and tools, then connect to the agent through Voice Live.',
     },
     tags: ['agents', 'voice', 'currency'],
   },

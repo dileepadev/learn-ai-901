@@ -1,5 +1,5 @@
 <script lang="ts">
-  /** Three questions, one recommendation. Mirrors how the exam frames these. */
+  /** Three questions, one recommendation. */
   let modelKind = $state<'foundry' | 'oss'>('foundry');
   let traffic = $state<'variable' | 'steady' | 'offline'>('variable');
   let residency = $state<'any' | 'zone' | 'geo'>('any');
@@ -7,10 +7,10 @@
   const result = $derived.by(() => {
     if (modelKind === 'oss') {
       return {
-        option: 'Managed compute (preview)',
+        option: 'Managed compute',
         type: '-',
         billing: 'Hourly, per accelerator SKU',
-        note: 'Open-source, partner and custom models that need dedicated GPU capacity use managed compute. Data processing is global, and content filtering is not available in public preview.',
+        note: 'Open-source, partner and custom models that need dedicated GPU capacity use managed compute. Data is processed globally or in a US or EU data zone, and content filtering is not available.',
         tone: 'warn',
       };
     }
