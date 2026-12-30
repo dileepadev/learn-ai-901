@@ -35,7 +35,7 @@ export const genaiModels: Module = {
             ['Hold a live spoken conversation', 'Realtime audio model (`gpt-realtime` family), or Voice Live'],
             ['Turn text into vectors for search or RAG', 'Embedding model'],
             ['Create an image from a description', 'Image generation model (GPT-image series)'],
-            ['Create a video from a description', 'Video generation model (Sora 2, preview)'],
+            ['Create a video from a description', 'Video generation model (for example from fal or NVIDIA Cosmos)'],
           ],
         },
         {

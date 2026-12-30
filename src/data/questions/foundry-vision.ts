@@ -84,7 +84,7 @@ export const foundryVisionQuestions: AuthoredQuestion[] = [
       },
     ],
     explanation:
-      'Image generation in Foundry is the GPT-image series - gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2 and the gpt-image-2.5 models - which also support editing with a mask (inpainting). Sora 2 is the video model, in preview. DALL·E 3 was retired in March 2026.',
+      'Image generation in Foundry is the GPT-image series - gpt-image-1, gpt-image-1-mini, gpt-image-1.5, gpt-image-2 and the gpt-image-2.5 models - which also support editing with a mask (inpainting). They make still images; video needs a separate video generation model. DALL·E 3 was retired in March 2026.',
     reference: {
       label: 'How to use image generation models from OpenAI',
       url: 'https://learn.microsoft.com/azure/foundry/openai/how-to/dall-e',
@@ -101,9 +101,9 @@ export const foundryVisionQuestions: AuthoredQuestion[] = [
     difficulty: 'medium',
     kind: 'exam',
     prompt:
-      'A marketing team needs a short generated video clip from a text description. Which Foundry model handles that?',
+      'A marketing team needs a short generated video clip from a text description. Which choice in Foundry handles that?',
     options: [
-      { id: 'a', text: 'Sora 2 (video generation, in preview)', correct: true },
+      { id: 'a', text: 'LTX v2.5, a video generation model from fal', correct: true },
       {
         id: 'b',
         text: 'gpt-image-2, generating a sequence of stills',
@@ -124,12 +124,12 @@ export const foundryVisionQuestions: AuthoredQuestion[] = [
       },
     ],
     explanation:
-      'Sora creates video scenes from text instructions and is in public preview. Keep the direction straight: generation creates media, Content Understanding and Vision consume it.',
+      'The Foundry model catalog has video generation models from several providers, including fal and NVIDIA. OpenAI\'s Sora 2 used to be the usual answer, but its last version was retired on 2 November 2026. Keep the direction straight: generation creates media, Content Understanding and Vision consume it.',
     reference: {
-      label: 'Sora 2 video generation overview (preview)',
-      url: 'https://learn.microsoft.com/azure/foundry/openai/concepts/video-generation',
+      label: 'Video generation models - Microsoft Learn training',
+      url: 'https://learn.microsoft.com/training/modules/get-started-vision-azure/4-video-generation',
       quote:
-        'Sora 2 is an AI model from OpenAI that creates realistic and imaginative video scenes from text instructions and/or input images or video.',
+        'Video-generation models are available from multiple providers including a leading-edge family of models from Fal and the Cosmos range of omnimodal models from Nvidia.',
     },
     tags: ['vision', 'video-generation', 'currency'],
   },
@@ -451,9 +451,9 @@ export const foundryVisionQuestions: AuthoredQuestion[] = [
       },
       {
         id: 'c',
-        text: 'Sora 2, generating a short clip and sampling frames from it',
+        text: 'A video model, generating a short clip and sampling frames from it',
         correct: false,
-        why: 'A video model, not an image model.',
+        why: 'The team needs still images, and image models produce those directly.',
       },
       {
         id: 'd',

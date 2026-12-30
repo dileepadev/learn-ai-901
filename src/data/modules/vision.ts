@@ -91,8 +91,8 @@ export const vision: Module = {
       blocks: [
         {
           t: 'changed',
-          title: 'DALL·E 3 has been retired',
-          body: '`dall-e-3` was **retired on 4 March 2026** and existing deployments no longer work. Image generation in Foundry is now the **GPT-image series**, and video generation is **Sora 2**, in preview. Notes that answer "DALL·E" are out of date.',
+          title: 'DALL·E 3 and Sora 2 have been retired',
+          body: '`dall-e-3` was **retired on 4 March 2026** and existing deployments no longer work. **Sora 2** followed: its last version was retired on **2 November 2026**. Image generation in Foundry is now the **GPT-image series**, and video generation comes from other providers in the model catalog, such as **fal** and **NVIDIA Cosmos**. Notes that answer "DALL·E" or "Sora" are out of date.',
         },
         {
           t: 'table',
@@ -103,7 +103,8 @@ export const vision: Module = {
             ['`gpt-image-2`', 'High-resolution and 4K output, improved editing, broad aspect ratios; higher latency and cost'],
             ['`gpt-image-1.5` / `gpt-image-1`', 'Realism and instruction-following with face preservation (limited access preview)'],
             ['`gpt-image-1-mini`', 'Cost-efficient and faster for bulk, iterative, non-portrait work (limited access preview)'],
-            ['`sora-2`', 'Video from text or images, with audio and remix - in preview'],
+            ['Video models from **fal**', 'Video from text or images with Kling, LTX and MiniMax models - in preview, and run by fal under its own terms'],
+            ['**NVIDIA Cosmos**', 'A range of omnimodal models that can also generate video'],
           ],
           caption: 'The catalog also carries image models from other providers, such as FLUX.',
         },
