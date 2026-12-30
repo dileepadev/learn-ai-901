@@ -15,6 +15,7 @@
     "preview": "astro preview",
     "check": "astro check && svelte-check --threshold error",
     "test:smoke": "node tests/smoke.mjs",
+    "test:quotes": "node tests/quotes.mjs",
     "astro": "astro"
   },
   "dependencies": {

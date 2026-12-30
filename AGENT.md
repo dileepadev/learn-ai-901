@@ -28,6 +28,7 @@ npm run build        # check + build
 npm run build:fast   # build, skipping check
 npm run preview      # serve dist/ on :4321
 npm run test:smoke   # Playwright smoke tests - needs `npm run preview` running first
+npm run test:quotes  # check every quote and link against the live Microsoft Learn pages
 ```
 
 ## Layout
@@ -45,6 +46,7 @@ src/components/    Svelte islands (the interactive UI); lesson/ renders lessons 
 src/pages/         Astro pages (the static shell)
 src/layouts/       Base.astro
 tests/smoke.mjs    Playwright smoke suite
+tests/quotes.mjs   Checks quotes and links against Microsoft Learn
 ```
 
 ## Content rules
@@ -61,6 +63,7 @@ tests/smoke.mjs    Playwright smoke suite
 - Give every question a real `reference`: a Microsoft Learn page that backs up the answer, plus a
   `quote` copied word for word from that page. Learners see it after they answer. Only change to
   the quote: set em dashes as spaced hyphens. The build rejects a missing quote or a non-Learn URL.
+  Microsoft edits these pages, so run `npm run test:quotes` to find quotes that no longer match.
 - Use **current** product naming: Microsoft Foundry (not Azure AI Foundry or Azure AI Studio),
   Foundry Tools (not Cognitive Services or Azure AI services), prompt agents and hosted agents,
   Azure Content Understanding, Foundry resource and project (not AI hub).
