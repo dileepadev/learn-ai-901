@@ -11,11 +11,13 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-31
+- Changes for the next release are available in development branches.
+
+## [v0.1.0] - 2026-12-31
 
 The first public release.
 
-### Added
+### Added - v0.1.0
 
 - A check that every quote and link still matches Microsoft Learn (`npm run test:quotes`), and a
   workflow that runs the content checks, build and smoke suite on every pull request.
@@ -50,7 +52,7 @@ The first public release.
 - Canonical and Open Graph metadata, theme colours, an SVG favicon, and a phone tab bar with a
   "More" menu.
 
-### Changed
+### Changed - v0.1.0
 
 - Every question's `objective` is now the exact skills-measured wording from the AI-901 study guide,
   and the build rejects one that is not. Questions were reviewed against the syllabus and the
@@ -79,7 +81,7 @@ The first public release.
 - Practice exam results report percent correct, with a note that Microsoft's 700 is a scaled
   score, instead of a linear "scaled" estimate.
 
-### Fixed
+### Fixed - v0.1.0
 
 - Lessons and comparisons no longer claim to know what the exam asks.
 - The agent code questions use the current SDK pattern, with the client bound to the agent by name.
@@ -107,9 +109,8 @@ The first public release.
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
-<!-- v1.0.0 -->
+<!-- v0.1.0 -->
 <!-- v0.0.1 -->
 
-[Unreleased]: https://github.com/dileepadev/learn-ai-901/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/dileepadev/learn-ai-901/releases/tag/v0.1.0
+[Unreleased]: https://github.com/dileepadev/learn-ai-901/branches
+[v0.1.0]: https://github.com/dileepadev/learn-ai-901/releases/tag/v0.1.0
