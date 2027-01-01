@@ -13,6 +13,15 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v0.1.1] - 2027-01-01
+
+Repairs links in the archived notes. The site works as in v0.1.0.
+
+### Fixed - v0.1.1
+
+- The table of contents of the computer vision notes no longer lists five headings that do not exist.
+- The checklist links in the pull request template open from a pull request.
+
 ## [v0.1.0] - 2026-12-31
 
 The first public release.
@@ -109,8 +118,10 @@ The first public release.
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
+<!-- v0.1.1 -->
 <!-- v0.1.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/learn-ai-901/branches
+[v0.1.1]: https://github.com/dileepadev/learn-ai-901/releases/tag/v0.1.1
 [v0.1.0]: https://github.com/dileepadev/learn-ai-901/releases/tag/v0.1.0

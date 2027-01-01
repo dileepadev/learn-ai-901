@@ -1,7 +1,7 @@
 {
   "name": "learn-ai-901",
   "type": "module",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Interactive exam-prep app for Microsoft Exam AI-901: Microsoft Azure AI Fundamentals",
   "engines": {
